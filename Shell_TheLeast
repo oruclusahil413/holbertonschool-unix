@@ -1,0 +1,69 @@
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~# cd ~/vi/holbertonschool-unix/shell_basics
+ls -l
+bash: cd: /root/vi/holbertonschool-unix/shell_basics: No such file or directory
+total 12
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 not_here
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 ready_to_be_removed
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~# ^C
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~# git clone https://github.com/oruclusahil413/holbertonschool-unix.git
+Cloning into 'holbertonschool-unix'...
+remote: Enumerating objects: 7, done.
+remote: Counting objects: 100% (7/7), done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 7 (delta 0), reused 4 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (7/7), done.
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~# cd holbertonschool-unix
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# cd shell_script
+bash: cd: shell_script: No such file or directory
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# cd shell_basics
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix/shell_basics# printf '#!/bin/bash\nls -l\n' > 1-listfiles
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix/shell_basics# chmod u+x 1-listfiles
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix/shell_basics# ^[[200~./1-listfiles~
+bash: ./1-listfiles~: No such file or directory
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix/shell_basics# ./1-listfiles
+total 8
+-rwxr-xr-x. 1 root root 17 Dec 21 09:15 0-bring_me_home
+-rwxr--r--. 1 root root 18 Dec 21 09:16 1-listfiles
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix/shell_basics# cd ..
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git add .
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git commit -m "Added listfiles bash"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'root@9018fd4d4696405992dd6a38a8d23383-2377118072.(none)')
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# ^C
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git config --global user.name "oruclusahil413"
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git config --global user.email "oruclusahil413@gmail.com"
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git commit -m 
+error: switch `m' requires a value
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git commit -m "Added listfiles bash"
+[main 598871d] Added listfiles bash
+ 1 file changed, 2 insertions(+)
+ create mode 100755 shell_basics/1-listfiles
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git push  
+Username for 'https://github.com': oruclusahil413   
+Password for 'https://oruclusahil413@github.com': 
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 389 bytes | 389.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/oruclusahil413/holbertonschool-unix.git
+   466cd7d..598871d  main -> main
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# git push
+Username for 'https://github.com': ^C
+root@9018fd4d4696405992dd6a38a8d23383-2377118072:~/holbertonschool-unix# 
