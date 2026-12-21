@@ -1,0 +1,115 @@
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~# cd /root
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~# mkdir vi
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~# vi /root/inserting 
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~# mkdir -p /root/vi
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~# cd /root/vi
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi inserting
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ls -l /root/vi/inserting
+-rw-r--r--. 1 root root 4 Dec 21 06:50 /root/vi/inserting
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# mkdir -p /root/vi
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# cd /root/vi
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi cutting
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi pasting
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi undoing
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi exiting
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi /root/vi/beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ls -l /root/vi/beginning_of_the_line
+-rw-r--r--. 1 root root 4 Dec 21 07:18 /root/vi/beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# echo "0" > /root/vi/beginning_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi end_of_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi end_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# vi end_of_the_line
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# git clone https://github.com/oruclusahil413/holbertonschool-unix.git
+Cloning into 'holbertonschool-unix'...
+Username for 'https://github.com': ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# git clone https://github.com/oruclusahil413/holbertonschool-unix.git
+Cloning into 'holbertonschool-unix'...
+warning: You appear to have cloned an empty repository.
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi# cd holbertonschool-unix
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# mkdir shell_basics
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# cd shell_basics
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# printf '#!/bin/bash\ncd ~\n' > 0-bring_me_home
+chmod u+x 0-bring_me_home
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# cd ..
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git add.      
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git add .
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git commit -m "Shell script"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'root@023341dc7162439ba880ae1c2c0794b2-2377118072.(none)')
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git config --global user.name "oruclusahil413@gmail.com"
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git config --global user.name "oruclusahil413"
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git config --global user.email "oruclusahil413@gmail.com"
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git commit -m "Shell Scripting" 
+[main (root-commit) 5a682ed] Shell Scripting
+ 1 file changed, 2 insertions(+)
+ create mode 100755 shell_basics/0-bring_me_home
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git push
+Username for 'https://github.com': oruclusahil413
+Password for 'https://oruclusahil413@github.com': 
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# ls -l 0-bring_me_home
+ls: cannot access '0-bring_me_home': No such file or directory
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# cd ~ /vi/holbertonschool-unix
+bash: cd: too many arguments
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# cd ~/vi/holbertonschool-unix
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# mkdir -p shell_basics
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# cd shell_basics
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# printf '#!/bin/bash\ncd ~\n' > 0-bring_me_home
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# ^[[200~chmod u+x 0-bring_me_home
+bash: $'\E[200~chmod': command not found
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# chmod u+x 0-bring_me_home
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# ls -l 0-bring_me_home
+-rwxr--r--. 1 root root 17 Dec 21 08:40 0-bring_me_home
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix/shell_basics# cd ..
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git add .
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git commit -m "Shell Scripting "
+On branch main
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+nothing to commit, working tree clean
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git push -u origin main
+Username for 'https://github.com': ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git push -u origin main
+Username for 'https://github.com': oruclusahil413
+Password for 'https://oruclusahil413@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/oruclusahil413/holbertonschool-unix.git/'
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# git push -u origin main
+Username for 'https://github.com': oruclusahil413 
+Password for 'https://oruclusahil413@github.com': 
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 288 bytes | 288.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/oruclusahil413/holbertonschool-unix.git
+ * [new branch]      main -> main
+Branch 'main' set up to track remote branch 'main' from 'origin'.
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# ^C
+root@023341dc7162439ba880ae1c2c0794b2-2377118072:~/vi/holbertonschool-unix# 
