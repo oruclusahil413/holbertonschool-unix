@@ -1,0 +1,131 @@
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~# git clone https://github.com/oruclusahil413/holbertonschool-unix.git
+Cloning into 'holbertonschool-unix'...
+remote: Enumerating objects: 14, done.
+remote: Counting objects: 100% (14/14), done.
+remote: Compressing objects: 100% (10/10), done.
+remote: Total 14 (delta 0), reused 8 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (14/14), 4.77 KiB | 1.59 MiB/s, done.
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~# 
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~# ^[[200~cd holbertonschool-unix/shell_basics~
+bash: $'\E[200~cd': command not found
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~# cd holbertonschool-unix/shell_basics
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# printf '#!/bin/bash\nls -l\n' > 2-listfiles 
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# chmod u+x 1-listfiles
+./1-listfiles
+total 12
+-rwxr-xr-x. 1 root root 17 Dec 22 05:43 0-bring_me_home
+-rwxr-xr-x. 1 root root 18 Dec 22 05:43 1-listfiles
+-rw-r--r--. 1 root root 18 Dec 22 05:46 2-listfiles
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# cd ..
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git add .       
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git commit -m "Added"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'root@6cf2c2e88e53472da33f864e6088eee7-2377118072.(none)')
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git push
+Username for 'https://github.com': oruclusahil413
+Password for 'https://oruclusahil413@github.com': 
+Everything up-to-date
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# ^C
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# 
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# cd ~/holbertonschool-unix/shell_basics
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# rm -f 2-listfiles
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# printf #!/bin/bash\nls -la\n' > 2-listmorefiles
+printf: usage: printf [-v var] format [arguments]
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# printf '#!/bin/bash\nls -la\n' > 2-listmorefiles
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# chmod u+x 2-listmorefiles
+./2-listmorefiles
+total 20
+drwxr-xr-x. 2 root root 4096 Dec 22 05:53 .
+drwxr-xr-x. 4 root root 4096 Dec 22 05:43 ..
+-rwxr-xr-x. 1 root root   17 Dec 22 05:43 0-bring_me_home
+-rwxr-xr-x. 1 root root   18 Dec 22 05:43 1-listfiles
+-rwxr--r--. 1 root root   19 Dec 22 05:53 2-listmorefiles
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# cd ..
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git add .
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git commit -m "Add listmorefiles 2"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'root@6cf2c2e88e53472da33f864e6088eee7-2377118072.(none)')
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# 
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git config --global user.name "oruclusahil413"
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git config --global user.email "oruclusahil413@gmail.com"
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git add .
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git commit -m "Add listmorefiles-2"
+[main 16afb21] Add listmorefiles-2
+ 1 file changed, 2 insertions(+)
+ create mode 100755 shell_basics/2-listmorefiles
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# git push 
+Username for 'https://github.com': oruclusahil413
+Password for 'https://oruclusahil413@github.com': 
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 393 bytes | 393.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/oruclusahil413/holbertonschool-unix.git
+   5d372a6..16afb21  main -> main
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix# cd shell_basics
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# cat << "CUT" >> 3-back  
+> #!/bin/bash
+> cd -
+> CUT
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# git add .
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# git commit -m "Added 3-back file with cat << command"
+[main 330bd1f] Added 3-back file with cat << command
+ 1 file changed, 2 insertions(+)
+ create mode 100644 shell_basics/3-back
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# git push
+Username for 'https://github.com': oruclusahil413
+Password for 'https://oruclusahil413@github.com': 
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 355 bytes | 355.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/oruclusahil413/holbertonschool-unix.git
+   16afb21..330bd1f  main -> main
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# ^C
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# chmod u+x 3-back
+git add 3-back
+git commit -m "Make 3-back executable"
+git push
+[main f6e1f9e] Make 3-back executable
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ mode change 100644 => 100755 shell_basics/3-back
+Username for 'https://github.com': oruclusahil413
+Password for 'https://oruclusahil413@github.com': 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 320 bytes | 320.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/oruclusahil413/holbertonschool-unix.git
+   330bd1f..f6e1f9e  main -> main
+root@6cf2c2e88e53472da33f864e6088eee7-2377118072:~/holbertonschool-unix/shell_basics# 
